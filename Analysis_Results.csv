@@ -1,0 +1,13 @@
+Metric,Value
+Raw Orders,340249
+Unique Orders,336547
+Clean Delivered Orders,316981
+Day Orders,144383
+Night Orders,29343
+Day Average GMV,575.30
+Night Average GMV,475.08
+Day On-Time Percentage,66.58
+Night On-Time Percentage,80.31
+Control Average Orders Per User,0.6501
+Free Delivery Average Orders Per User,0.7467
+Experiment Lift Percentage,14.85
